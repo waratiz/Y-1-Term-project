@@ -1,0 +1,182 @@
+<!-- views/admin/orders.ejs -->
+<%- include('../partials/admin-header', { title: 'Order Management', currentPage: 'orders' }) %>
+
+<!-- Filters -->
+<div class="bg-white rounded-lg shadow-md p-6 mb-6">
+  <div class="flex gap-4">
+    <select id="status-filter" class="px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-600 focus:border-transparent">
+      <option value="">All Status</option>
+      <option value="PAID" <%= selectedStatus === 'PAID' ? 'selected' : '' %>>Paid</option>
+      <option value="SHIPPED" <%= selectedStatus === 'SHIPPED' ? 'selected' : '' %>>Shipped</option>
+      <option value="COMPLETED" <%= selectedStatus === 'COMPLETED' ? 'selected' : '' %>>Completed</option>
+    </select>
+  </div>
+</div>
+
+<!-- Orders Table -->
+<div class="bg-white rounded-lg shadow-md overflow-hidden">
+  <div class="overflow-x-auto">
+    <table class="w-full">
+      <thead class="bg-gray-50 border-b border-gray-200">
+        <tr>
+          <th class="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Order ID</th>
+          <th class="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Customer</th>
+          <th class="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Items</th>
+          <th class="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Total</th>
+          <th class="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Status</th>
+          <th class="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Date</th>
+          <th class="px-6 py-3 text-left text-xs font-semibold text-gray-600 uppercase">Actions</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-gray-200">
+        <% if (orders.length === 0) { %>
+          <tr>
+            <td colspan="7" class="px-6 py-8 text-center text-gray-500">
+              No orders found
+            </td>
+          </tr>
+        <% } else { %>
+          <% orders.forEach(order => { %>
+            <tr class="hover:bg-gray-50">
+              <td class="px-6 py-4">
+                <span class="font-semibold">#<%= order.id %></span>
+              </td>
+              <td class="px-6 py-4">
+                <div>
+                  <p class="font-semibold"><%= order.customerName %></p>
+                  <p class="text-sm text-gray-600">ID: <%= order.customerId %></p>
+                </div>
+              </td>
+              <td class="px-6 py-4">
+                <button onclick="toggleOrderDetails(<%= order.id %>)" class="text-purple-600 hover:text-purple-800 font-semibold">
+                  <%= order.items.length %> item(s)
+                  <i class="fas fa-chevron-down ml-1"></i>
+                </button>
+              </td>
+              <td class="px-6 py-4 font-bold text-purple-600">
+                ฿<%= order.total.toLocaleString() %>
+              </td>
+              <td class="px-6 py-4" id="status-cell-<%= order.id %>">
+                <% if (order.status === 'PAID') { %>
+                  <span class="px-3 py-1 text-xs font-semibold rounded-full bg-blue-100 text-blue-800">
+                    <i class="fas fa-clock mr-1"></i>Paid
+                  </span>
+                <% } else if (order.status === 'SHIPPED') { %>
+                  <span class="px-3 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-800">
+                    <i class="fas fa-shipping-fast mr-1"></i>Shipped
+                  </span>
+                <% } else { %>
+                  <span class="px-3 py-1 text-xs font-semibold rounded-full bg-gray-100 text-gray-800">
+                    <i class="fas fa-check-circle mr-1"></i>Completed
+                  </span>
+                <% } %>
+              </td>
+              <td class="px-6 py-4 text-sm text-gray-600">
+                <%= new Date(order.createdAt).toLocaleDateString() %>
+              </td>
+              <td class="px-6 py-4" id="action-cell-<%= order.id %>">
+                <% if (order.status === 'PAID') { %>
+                  <button 
+                    onclick="updateOrderStatus(<%= order.id %>, 'SHIPPED')"
+                    class="bg-green-600 text-white px-3 py-1 rounded text-xs hover:bg-green-700 transition"
+                  >
+                    <i class="fas fa-truck mr-1"></i>Ship
+                  </button>
+                <% } else if (order.status === 'SHIPPED') { %>
+                  <button 
+                    onclick="updateOrderStatus(<%= order.id %>, 'COMPLETED')"
+                    class="bg-gray-600 text-white px-3 py-1 rounded text-xs hover:bg-gray-700 transition"
+                  >
+                    <i class="fas fa-check mr-1"></i>Complete
+                  </button>
+                <% } else { %>
+                  <span class="text-gray-400 text-xs">No actions</span>
+                <% } %>
+              </td>
+            </tr>
+            <!-- Order Details (Hidden by default) -->
+            <tr id="order-details-<%= order.id %>" class="hidden bg-gray-50">
+              <td colspan="7" class="px-6 py-4">
+                <div class="bg-white rounded-lg p-4">
+                  <h4 class="font-semibold mb-3">Order Items:</h4>
+                  <div class="space-y-2">
+                    <% order.items.forEach(item => { %>
+                      <div class="flex justify-between items-center p-2 bg-gray-50 rounded">
+                        <div class="flex-1">
+                          <p class="font-semibold"><%= item.productName %></p>
+                          <% if (item.attributes && Object.keys(item.attributes).length > 0) { %>
+                            <p class="text-sm text-gray-600">
+                              <% for (let [key, value] of Object.entries(item.attributes)) { %>
+                                <%= key %>: <%= value %> 
+                              <% } %>
+                            </p>
+                          <% } %>
+                          <p class="text-sm text-gray-600">
+                            ฿<%= item.price.toLocaleString() %> × <%= item.quantity %>
+                          </p>
+                        </div>
+                        <div class="font-bold text-purple-600">
+                          ฿<%= item.subtotal.toLocaleString() %>
+                        </div>
+                      </div>
+                    <% }); %>
+                  </div>
+                </div>
+              </td>
+            </tr>
+          <% }); %>
+        <% } %>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+  // Status filter
+  document.getElementById('status-filter')?.addEventListener('change', function() {
+    const status = this.value;
+    window.location.href = `/admin/orders${status ? '?status=' + status : ''}`;
+  });
+
+  // Toggle order details
+  function toggleOrderDetails(orderId) {
+    const details = document.getElementById(`order-details-${orderId}`);
+    details?.classList.toggle('hidden');
+  }
+
+  // Update order status
+  async function updateOrderStatus(orderId, newStatus) {
+    if (!confirm(`Update order status to ${newStatus}?`)) return;
+    
+    try {
+      const response = await fetch(`/admin/api/orders/${orderId}/status`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ status: newStatus })
+      });
+
+      if (response.ok) {
+        // Update status badge in-place (no page reload = no session risk)
+        const statusCell = document.getElementById(`status-cell-${orderId}`);
+        const actionCell = document.getElementById(`action-cell-${orderId}`);
+        if (newStatus === 'SHIPPED') {
+          statusCell.innerHTML = '<span class="px-3 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-800"><i class="fas fa-shipping-fast mr-1"></i>Shipped</span>';
+          actionCell.innerHTML = `<button onclick="updateOrderStatus(${orderId}, 'COMPLETED')" class="bg-gray-600 text-white px-3 py-1 rounded text-xs hover:bg-gray-700 transition"><i class="fas fa-check mr-1"></i>Complete</button>`;
+        } else if (newStatus === 'COMPLETED') {
+          statusCell.innerHTML = '<span class="px-3 py-1 text-xs font-semibold rounded-full bg-gray-100 text-gray-800"><i class="fas fa-check-circle mr-1"></i>Completed</span>';
+          actionCell.innerHTML = '<span class="text-gray-400 text-xs">No actions</span>';
+        }
+      } else if (response.status === 401) {
+        alert('Session expired. Please log in again.');
+        window.location.href = '/admin/login';
+      } else {
+        alert('Failed to update order status');
+      }
+    } catch (error) {
+      alert('An error occurred. Please refresh and try again.');
+      console.error(error);
+    }
+  }
+</script>
+
+<%- include('../partials/admin-footer') %>

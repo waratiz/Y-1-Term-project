@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Mobile Games",
+    "slug": "mobile-games",
+    "description": "Popular mobile game accounts"
+  },
+  {
+    "id": 2,
+    "name": "PC Games",
+    "slug": "pc-games",
+    "description": "PC game accounts and items"
+  },
+  {
+    "id": 3,
+    "name": "RPG Games",
+    "slug": "rpg-games",
+    "description": "Role-playing game accounts"
+  },
+  {
+    "id": 4,
+    "name": "Action Games",
+    "slug": "action-games",
+    "description": "Action and adventure game accounts"
+  }
+]

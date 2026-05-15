@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - GameStore</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #4c1d95 0%, #6d28d9 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .input-field {
+      transition: all 0.3s ease;
+    }
+    .input-field:focus {
+      box-shadow: 0 4px 12px rgba(109, 40, 217, 0.2);
+    }
+    .social-btn {
+      transition: all 0.3s ease;
+    }
+    .social-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+  <div class="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden">
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-purple-800 to-purple-700 p-6 text-center">
+      <div class="inline-flex items-center justify-center w-16 h-16 bg-white bg-opacity-20 rounded-full mb-3">
+        <i class="fas fa-user-plus text-4xl text-white"></i>
+      </div>
+      <h1 class="text-3xl font-bold text-white">Create Account</h1>
+      <p class="text-purple-200 mt-1">Join GameStore Today</p>
+    </div>
+
+    <div class="p-8">
+      <% if (error) { %>
+        <div class="bg-red-50 border-l-4 border-red-500 text-red-700 p-4 rounded mb-6">
+          <i class="fas fa-exclamation-circle mr-2"></i>
+          <%= error %>
+        </div>
+      <% } %>
+
+      <% if (success) { %>
+        <div class="bg-green-50 border-l-4 border-green-500 text-green-700 p-4 rounded mb-6">
+          <i class="fas fa-check-circle mr-2"></i>
+          <%= success %>
+        </div>
+      <% } %>
+
+      <form method="POST" action="/register" class="space-y-5">
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            <i class="fas fa-user mr-2 text-purple-700"></i>Full Name
+          </label>
+          <input 
+            type="text" 
+            name="name" 
+            required
+            class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-700 focus:border-transparent outline-none"
+            placeholder="Enter your full name"
+          >
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            <i class="fas fa-envelope mr-2 text-purple-700"></i>Email Address
+          </label>
+          <input 
+            type="email" 
+            name="email" 
+            required
+            class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-700 focus:border-transparent outline-none"
+            placeholder="Enter your email"
+          >
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            <i class="fas fa-lock mr-2 text-purple-700"></i>Password
+          </label>
+          <input 
+            type="password" 
+            name="password" 
+            required
+            minlength="6"
+            class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-700 focus:border-transparent outline-none"
+            placeholder="Create a password (min 6 characters)"
+          >
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-gray-700 mb-2">
+            <i class="fas fa-lock mr-2 text-purple-700"></i>Confirm Password
+          </label>
+          <input 
+            type="password" 
+            name="confirmPassword" 
+            required
+            minlength="6"
+            class="input-field w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:ring-2 focus:ring-purple-700 focus:border-transparent outline-none"
+            placeholder="Confirm your password"
+          >
+        </div>
+
+        <div class="flex items-start">
+          <input 
+            type="checkbox" 
+            id="terms" 
+            name="terms" 
+            required
+            class="mt-1 h-4 w-4 text-purple-700 focus:ring-purple-700 border-gray-300 rounded"
+          >
+          <label for="terms" class="ml-2 text-sm text-gray-700">
+            I agree to the <a href="/terms" class="text-purple-700 hover:underline">Terms and Conditions</a> and <a href="/privacy" class="text-purple-700 hover:underline">Privacy Policy</a>
+          </label>
+        </div>
+
+        <button 
+          type="submit" 
+          class="w-full bg-gradient-to-r from-purple-800 to-purple-700 text-white py-3 rounded-lg hover:from-purple-900 hover:to-purple-800 transition font-semibold shadow-md"
+        >
+          <i class="fas fa-user-plus mr-2"></i>Create Account
+        </button>
+
+        <div class="text-center mt-6">
+          <p class="text-gray-600">
+            Already have an account? 
+            <a href="/login" class="text-purple-700 hover:text-purple-900 font-semibold hover:underline">
+              Login here
+            </a>
+          </p>
+        </div>
+      </form>
+
+      <div class="mt-6 text-center">
+        <a href="/" class="text-purple-700 hover:text-purple-900 font-semibold transition">
+          <i class="fas fa-arrow-left mr-2"></i>Back to Home
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Password validation
+    document.querySelector('form').addEventListener('submit', function(e) {
+      const password = document.querySelector('input[name="password"]').value;
+      const confirmPassword = document.querySelector('input[name="confirmPassword"]').value;
+      
+      if (password !== confirmPassword) {
+        e.preventDefault();
+        alert('Passwords do not match!');
+      }
+    });
+  </script>
+</body>
+</html>

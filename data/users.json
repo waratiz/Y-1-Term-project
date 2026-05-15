@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "username": "customer1",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "password123",
+    "role": "customer"
+  },
+  {
+    "id": 2,
+    "username": "customer2",
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "password": "password123",
+    "role": "customer"
+  },
+  {
+    "id": 3,
+    "username": "customer3",
+    "name": "Mike Johnson",
+    "email": "mike@example.com",
+    "password": "password123",
+    "role": "customer"
+  },
+  {
+    "id": 4,
+    "username": "olytasa484",
+    "name": "olytasa",
+    "email": "olytasa48@gmail.com",
+    "password": "231788901",
+    "role": "customer"
+  },
+  {
+    "id": 5,
+    "username": "admin",
+    "name": "olytasa",
+    "email": "olytasa48@gmail.com",
+    "password": "admin123",
+    "role": "admin"
+  },
+  {
+    "id": 6,
+    "username": "nattaman63846",
+    "name": "efsd",
+    "email": "nattaman6384@gmail.com",
+    "password": "231788901",
+    "role": "customer"
+  },
+  {
+    "id": 7,
+    "username": "a7",
+    "name": "Anonymous",
+    "email": "a@g.com",
+    "password": "123456",
+    "role": "customer"
+  }
+]

@@ -1,0 +1,108 @@
+<!-- views/client/contact.ejs -->
+<%- include('../partials/header', { title: 'Contact Us', user, cart }) %>
+
+<div class="bg-gray-100 py-8">
+  <div class="container mx-auto px-4">
+    <h1 class="text-3xl font-bold text-gray-800 mb-6">
+      <i class="fas fa-envelope"></i> Contact Us
+    </h1>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <!-- Contact Information -->
+      <div>
+        <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+          <h2 class="text-xl font-semibold mb-4">Get in Touch</h2>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <i class="fas fa-map-marker-alt text-purple-600 text-xl mt-1"></i>
+              <div>
+                <h3 class="font-semibold">Address</h3>
+                <p class="text-gray-600">239 Huay Kaew Road, Suthep, Mueang Chiang Mai<br>Chiang Mai 50200, Thailand</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fas fa-phone text-purple-600 text-xl mt-1"></i>
+              <div>
+                <h3 class="font-semibold">Phone</h3>
+                <p class="text-gray-600">+66 53 942 222</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fas fa-envelope text-purple-600 text-xl mt-1"></i>
+              <div>
+                <h3 class="font-semibold">Email</h3>
+                <p class="text-gray-600">support@gamestore.com</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i class="fas fa-clock text-purple-600 text-xl mt-1"></i>
+              <div>
+                <h3 class="font-semibold">Business Hours</h3>
+                <p class="text-gray-600">24/7 - Available around the clock</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social Media -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+          <h2 class="text-xl font-semibold mb-4">Follow Us</h2>
+          <div class="flex gap-4">
+            <a href="#" class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-12 h-12 bg-sky-400 text-white rounded-full flex items-center justify-center hover:bg-sky-500 transition">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="w-12 h-12 bg-green-500 text-white rounded-full flex items-center justify-center hover:bg-green-600 transition">
+              <i class="fab fa-line"></i>
+            </a>
+            <a href="#" class="w-12 h-12 bg-pink-600 text-white rounded-full flex items-center justify-center hover:bg-pink-700 transition">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div>
+        <div class="bg-white rounded-lg shadow-md overflow-hidden h-full">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3777.0870373654386!2d98.95347831487782!3d18.806478987253767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da3a7e90bb6f5d%3A0x98d46592e72e66d5!2sChiang%20Mai%20University!5e0!3m2!1sen!2sth!4v1234567890123!5m2!1sen!2sth" 
+            width="100%" 
+            height="100%" 
+            style="border:0; min-height: 500px;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="mt-8 bg-white rounded-lg shadow-md p-6">
+      <h2 class="text-2xl font-bold mb-6">Frequently Asked Questions</h2>
+      <div class="space-y-4">
+        <div class="border-b border-gray-200 pb-4">
+          <h3 class="font-semibold text-lg mb-2">How do I receive my account after purchase?</h3>
+          <p class="text-gray-600">After completing your payment, you will receive an email with the account credentials immediately. The information is also available in your order history.</p>
+        </div>
+        <div class="border-b border-gray-200 pb-4">
+          <h3 class="font-semibold text-lg mb-2">Are the accounts safe and guaranteed?</h3>
+          <p class="text-gray-600">Yes! All our accounts are verified and come with a money-back guarantee. We ensure all accounts are authentic and ready to use.</p>
+        </div>
+        <div class="border-b border-gray-200 pb-4">
+          <h3 class="font-semibold text-lg mb-2">What payment methods do you accept?</h3>
+          <p class="text-gray-600">We accept credit/debit cards, QR code payments, e-wallets, and online banking transfers.</p>
+        </div>
+        <div class="pb-4">
+          <h3 class="font-semibold text-lg mb-2">Can I get a refund?</h3>
+          <p class="text-gray-600">Yes, we offer refunds within 24 hours if there's an issue with the account. Please contact our support team for assistance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>

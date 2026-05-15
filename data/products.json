@@ -1,0 +1,387 @@
+[
+  {
+    "id": 1,
+    "categoryId": 1,
+    "name": "Genshin Impact Account - Asia Server",
+    "description": "High-level Genshin Impact account with multiple 5-star characters. Asia server. Includes 50,000+ Primogems and various rare weapons.",
+    "price": 1299,
+    "imageUrl": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "Asia",
+          "Global",
+          "Europe"
+        ]
+      },
+      {
+        "name": "Adventure Rank",
+        "options": [
+          "AR 50",
+          "AR 55",
+          "AR 60"
+        ]
+      }
+    ],
+    "featured": true,
+    "stock": "in-stock"
+  },
+  {
+    "id": 2,
+    "categoryId": 1,
+    "name": "Honkai Star Rail - 180k Stellar Jade",
+    "description": "Fresh Honkai Star Rail account with 180,000+ Stellar Jade ready for your favorite characters. Includes starter characters.",
+    "price": 899,
+    "imageUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "Asia",
+          "America",
+          "Europe"
+        ]
+      }
+    ],
+    "featured": true,
+    "stock": "in-stock"
+  },
+  {
+    "id": 3,
+    "categoryId": 1,
+    "name": "PUBG Mobile - Conqueror Tier",
+    "description": "PUBG Mobile account with Conqueror tier ranking. Many exclusive skins and gun skins. Season pass active.",
+    "price": 1599,
+    "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "Asia",
+          "North America",
+          "Europe"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 4,
+    "categoryId": 1,
+    "name": "Mobile Legends - Mythic Glory Account",
+    "description": "Mythic Glory ranked account with 100+ heroes unlocked. Many epic and legendary skins included.",
+    "price": 999,
+    "imageUrl": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "Asia",
+          "North America"
+        ]
+      }
+    ],
+    "featured": true,
+    "stock": "in-stock"
+  },
+  {
+    "id": 5,
+    "categoryId": 1,
+    "name": "Free Fire - 500k Diamonds",
+    "description": "Free Fire account loaded with 500,000+ diamonds. All characters unlocked with exclusive bundles.",
+    "price": 799,
+    "imageUrl": "https://images.unsplash.com/photo-1591370874773-6702e8f12fd8?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "Asia",
+          "Brazil",
+          "Middle East"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 6,
+    "categoryId": 2,
+    "name": "Steam Account - 50+ Premium Games",
+    "description": "Steam account with over 50 premium games including GTA V, Red Dead Redemption 2, Cyberpunk 2077, and more.",
+    "price": 2499,
+    "imageUrl": "https://images.unsplash.com/photo-1592155931584-901ac15763e3?w=500",
+    "attributes": [
+      {
+        "name": "Region",
+        "options": [
+          "Global",
+          "EU",
+          "US"
+        ]
+      }
+    ],
+    "featured": true,
+    "stock": "in-stock"
+  },
+  {
+    "id": 7,
+    "categoryId": 2,
+    "name": "League of Legends - Diamond Rank",
+    "description": "LoL account with Diamond rank. Over 100 champions with multiple rare skins. Honor level 5.",
+    "price": 1899,
+    "imageUrl": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "NA",
+          "EUW",
+          "EUNE",
+          "Asia"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 8,
+    "categoryId": 2,
+    "name": "Valorant - Immortal Rank Account",
+    "description": "Valorant account at Immortal rank with exclusive weapon skins and agent unlocks. Ready for competitive play.",
+    "price": 2199,
+    "imageUrl": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "NA",
+          "EU",
+          "Asia",
+          "Korea"
+        ]
+      }
+    ],
+    "featured": true,
+    "stock": "in-stock"
+  },
+  {
+    "id": 9,
+    "categoryId": 2,
+    "name": "Counter-Strike 2 - Prime Account",
+    "description": "CS2 Prime status account with competitive rank. Includes rare knife skin and various weapon skins.",
+    "price": 1499,
+    "imageUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=500",
+    "attributes": [
+      {
+        "name": "Region",
+        "options": [
+          "Global"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 10,
+    "categoryId": 2,
+    "name": "Dota 2 - High MMR Account",
+    "description": "Dota 2 account with 5000+ MMR. Extensive hero pool with rare immortal items and arcanas.",
+    "price": 1799,
+    "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "EU West",
+          "EU East",
+          "US East",
+          "SEA"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 11,
+    "categoryId": 3,
+    "name": "Final Fantasy XIV - Max Level Character",
+    "description": "FFXIV account with max level character across all expansions. Multiple jobs at level cap. Exclusive mounts and minions.",
+    "price": 2999,
+    "imageUrl": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "NA Data Center",
+          "EU Data Center",
+          "JP Data Center"
+        ]
+      }
+    ],
+    "featured": true,
+    "stock": "in-stock"
+  },
+  {
+    "id": 12,
+    "categoryId": 3,
+    "name": "World of Warcraft - Mythic Geared",
+    "description": "WoW account with multiple max-level characters. Mythic raid gear, rare mounts, and achievements.",
+    "price": 3499,
+    "imageUrl": "https://images.unsplash.com/photo-1591370874773-6702e8f12fd8?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "US Servers",
+          "EU Servers"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 13,
+    "categoryId": 3,
+    "name": "Elden Ring - Completed Save",
+    "description": "Elden Ring save with all bosses defeated, weapons collected, and areas explored. Multiple character builds available.",
+    "price": 599,
+    "imageUrl": "https://images.unsplash.com/photo-1592155931584-901ac15763e3?w=500",
+    "attributes": [
+      {
+        "name": "Platform",
+        "options": [
+          "PC",
+          "PlayStation",
+          "Xbox"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 14,
+    "categoryId": 3,
+    "name": "Dragon Quest - Endgame Account",
+    "description": "Dragon Quest account with endgame progression. All characters maxed with legendary equipment.",
+    "price": 1299,
+    "imageUrl": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=500",
+    "attributes": [
+      {
+        "name": "Server",
+        "options": [
+          "Global",
+          "Asia"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 15,
+    "categoryId": 3,
+    "name": "Pokemon GO - Level 45 Account",
+    "description": "Pokemon GO account at level 45 with many legendary and shiny Pokemon. Includes regional exclusives.",
+    "price": 899,
+    "imageUrl": "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=500",
+    "attributes": [
+      {
+        "name": "Region",
+        "options": [
+          "Global"
+        ]
+      }
+    ],
+    "featured": true,
+    "stock": "in-stock"
+  },
+  {
+    "id": 17,
+    "categoryId": 4,
+    "name": "Call of Duty Warzone - High KD",
+    "description": "Warzone account with high KD ratio and stats. Includes exclusive operator skins and weapon blueprints.",
+    "price": 1399,
+    "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=500",
+    "attributes": [
+      {
+        "name": "Platform",
+        "options": [
+          "PC",
+          "PlayStation",
+          "Xbox"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 18,
+    "categoryId": 4,
+    "name": "Fortnite - Rare Skins Account",
+    "description": "Fortnite account with multiple rare and exclusive skins including OG defaults and battle pass skins from early seasons.",
+    "price": 1799,
+    "imageUrl": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500",
+    "attributes": [
+      {
+        "name": "Platform",
+        "options": [
+          "PC",
+          "PlayStation",
+          "Xbox",
+          "Switch"
+        ]
+      }
+    ],
+    "featured": true,
+    "stock": "in-stock"
+  },
+  {
+    "id": 19,
+    "categoryId": 4,
+    "name": "Overwatch 2 - Grandmaster Rank",
+    "description": "Overwatch 2 account at Grandmaster rank with golden weapons and exclusive skins. All heroes unlocked.",
+    "price": 2299,
+    "imageUrl": "https://images.unsplash.com/photo-1591370874773-6702e8f12fd8?w=500",
+    "attributes": [
+      {
+        "name": "Platform",
+        "options": [
+          "PC",
+          "PlayStation",
+          "Xbox"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  },
+  {
+    "id": 20,
+    "categoryId": 4,
+    "name": "Destiny 2 - Max Power Account",
+    "description": "Destiny 2 account with max power level across all characters. Rare weapons and exotic armor collection.",
+    "price": 1599,
+    "imageUrl": "https://images.unsplash.com/photo-1592155931584-901ac15763e3?w=500",
+    "attributes": [
+      {
+        "name": "Platform",
+        "options": [
+          "PC",
+          "PlayStation",
+          "Xbox"
+        ]
+      }
+    ],
+    "featured": false,
+    "stock": "in-stock"
+  }
+]

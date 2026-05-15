@@ -1,0 +1,33 @@
+{
+  "name": "gamestore-webshop",
+  "version": "1.0.0",
+  "description": "Online Game Store - Term Project",
+  "main": "src/app.ts",
+  "scripts": {
+    "dev": "nodemon",
+    "start": "ts-node-dev src/app.ts"
+  },
+  "keywords": [
+    "gamestore",
+    "webshop",
+    "express",
+    "typescript"
+  ],
+  "author": "Team",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cookie-parser": "^1.4.6",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/express-session": "^1.18.2",
+    "@types/node": "^25.3.3",
+    "nodemon": "^3.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,12 @@
+Team Members:
+================
+
+1. [Full Name] - [Student ID] - Role: UI
+   - Responsible for: views/client/*, public/css/client/*
+
+2. [Full Name] - [Student ID] - Role: API  
+   - Responsible for: src/services/*, src/models/*, data/*
+
+3. [Full Name] - [Student ID] - Role: Admin
+   - Responsible for: src/controllers/*, views/admin/*, public/css/admin/*
+   - Acts as integrator for: src/app.ts, src/routes/*

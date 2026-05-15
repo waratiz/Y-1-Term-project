@@ -1,0 +1,219 @@
+[
+  {
+    "id": 1,
+    "customerId": 1,
+    "customerName": "Customer 1",
+    "items": [
+      {
+        "productId": 4,
+        "productName": "Mobile Legends - Mythic Glory Account",
+        "price": 999,
+        "quantity": 3,
+        "attributes": {
+          "Server": "Asia"
+        },
+        "subtotal": 2997
+      }
+    ],
+    "total": 2997,
+    "status": "COMPLETED",
+    "createdAt": "2026-02-25T13:39:19.092Z"
+  },
+  {
+    "id": 2,
+    "customerId": 4,
+    "customerName": "olytasa",
+    "items": [
+      {
+        "productId": 4,
+        "productName": "Mobile Legends - Mythic Glory Account",
+        "price": 999,
+        "quantity": 1,
+        "attributes": {
+          "Server": "Asia"
+        },
+        "subtotal": 999
+      }
+    ],
+    "total": 999,
+    "status": "COMPLETED",
+    "createdAt": "2026-02-26T04:52:19.811Z"
+  },
+  {
+    "id": 3,
+    "customerId": 4,
+    "customerName": "olytasa",
+    "items": [
+      {
+        "productId": 12,
+        "productName": "World of Warcraft - Mythic Geared",
+        "price": 3499,
+        "quantity": 1,
+        "attributes": {
+          "Server": "US Servers"
+        },
+        "subtotal": 3499
+      }
+    ],
+    "total": 3499,
+    "status": "COMPLETED",
+    "payment": {
+      "method": "promptpay",
+      "label": "PromptPay (QR)",
+      "reference": "PP-TJPCC3-294350",
+      "status": "PAID",
+      "paidAt": "2026-02-26T05:04:54.350Z",
+      "details": {
+        "truemoneyPhone": null,
+        "cardLast4": null,
+        "cardName": null
+      }
+    },
+    "createdAt": "2026-02-26T05:04:54.350Z"
+  },
+  {
+    "id": 4,
+    "customerId": 4,
+    "customerName": "olytasa",
+    "items": [
+      {
+        "productId": 2,
+        "productName": "Honkai Star Rail - 180k Stellar Jade",
+        "price": 899,
+        "quantity": 1,
+        "attributes": {
+          "Server": "Asia"
+        },
+        "subtotal": 899
+      }
+    ],
+    "total": 899,
+    "status": "SHIPPED",
+    "payment": {
+      "method": "promptpay",
+      "label": "PromptPay (QR)",
+      "reference": "PP-V2TIYQ-353160",
+      "status": "PAID",
+      "paidAt": "2026-02-26T05:05:53.161Z",
+      "details": {
+        "truemoneyPhone": null,
+        "cardLast4": null,
+        "cardName": null
+      }
+    },
+    "createdAt": "2026-02-26T05:05:53.161Z"
+  },
+  {
+    "id": 5,
+    "customerId": 4,
+    "customerName": "olytasa",
+    "items": [
+      {
+        "productId": 2,
+        "productName": "Honkai Star Rail - 180k Stellar Jade",
+        "price": 899,
+        "quantity": 1,
+        "attributes": {
+          "Server": "Asia"
+        },
+        "subtotal": 899
+      }
+    ],
+    "total": 899,
+    "status": "SHIPPED",
+    "payment": {
+      "method": "truemoney",
+      "label": "TrueMoney Wallet",
+      "reference": "TM-3VIYXD-922192",
+      "status": "PAID",
+      "paidAt": "2026-02-26T06:22:02.193Z",
+      "details": {
+        "truemoneyPhone": "0946352454",
+        "cardLast4": null,
+        "cardName": null
+      }
+    },
+    "createdAt": "2026-02-26T06:22:02.193Z"
+  },
+  {
+    "id": 6,
+    "customerId": 4,
+    "customerName": "olytasa",
+    "items": [
+      {
+        "productId": 4,
+        "productName": "Mobile Legends - Mythic Glory Account",
+        "price": 999,
+        "quantity": 1,
+        "attributes": {
+          "Server": "Asia"
+        },
+        "subtotal": 999
+      }
+    ],
+    "total": 999,
+    "status": "COMPLETED",
+    "createdAt": "2026-02-26T09:28:57.671Z"
+  },
+  {
+    "id": 7,
+    "customerId": 1,
+    "customerName": "John Doe",
+    "items": [
+      {
+        "productId": 1,
+        "productName": "Genshin Impact Account - Asia Server",
+        "price": 1299,
+        "quantity": 2,
+        "attributes": {
+          "Server": "Asia",
+          "Adventure Rank": "AR 50"
+        },
+        "subtotal": 2598
+      }
+    ],
+    "total": 2598,
+    "status": "COMPLETED",
+    "createdAt": "2026-03-05T05:12:29.746Z"
+  },
+  {
+    "id": 8,
+    "customerId": 6,
+    "customerName": "efsd",
+    "items": [
+      {
+        "productId": 4,
+        "productName": "Mobile Legends - Mythic Glory Account",
+        "price": 999,
+        "quantity": 1,
+        "attributes": {
+          "Server": "Asia"
+        },
+        "subtotal": 999
+      }
+    ],
+    "total": 999,
+    "status": "SHIPPED",
+    "createdAt": "2026-03-11T05:23:12.322Z"
+  },
+  {
+    "id": 9,
+    "customerId": 1,
+    "customerName": "John Doe",
+    "items": [
+      {
+        "productId": 4,
+        "productName": "Mobile Legends - Mythic Glory Account",
+        "price": 999,
+        "quantity": 1,
+        "attributes": {
+          "Server": "Asia"
+        },
+        "subtotal": 999
+      }
+    ],
+    "total": 999,
+    "status": "PAID",
+    "createdAt": "2026-03-11T05:56:01.172Z"
+  }
+]
